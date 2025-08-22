@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karanja Tree / करंज (Pongamia pinnata) - Complete Guide</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <style>
+    :root {
+      --accent-color: #2e7d32;
+      --background-color: #b792db;
+      --text-color: #2a2a2a;
+      --heading-color: #351c75;
+    }
+
+    body {
+      background-color: var(--background-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 0;
+    }
+
+    .slider {
+      width: 90%;
+      max-width: 760px;
+      height: 420px;
+      position: relative;
+      margin: 22px auto;
+      overflow: hidden;
+      border-radius: 14px;
+      box-shadow: 0 0 18px rgba(0,0,0,0.25);
+      background: #fff;
+    }
+
+    .slides {
+      width: 400%;
+      height: 100%;
+      display: flex;
+      transition: transform 0.6s ease;
+    }
+
+    .slide { width: 25%; flex-shrink: 0; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; }
+
+    input[type="radio"] { display: none; }
+
+    .navigation-manual {
+      position: absolute; bottom: 18px; width: 100%;
+      display: flex; justify-content: center; gap: 10px; z-index: 10;
+    }
+
+    .manual-btn {
+      width: 12px; height: 12px;
+      border: 2px solid #fff; border-radius: 50%;
+      cursor: pointer; transition: background 0.3s ease;
+      background: rgba(255,255,255,0.4);
+    }
+    .manual-btn:hover { background: #fff; }
+
+    #radio1:checked ~ .slides { transform: translateX(0); }
+    #radio2:checked ~ .slides { transform: translateX(-25%); }
+    #radio3:checked ~ .slides { transform: translateX(-50%); }
+    #radio4:checked ~ .slides { transform: translateX(-75%); }
+
+    #radio1:checked ~ .navigation-manual .manual-btn:nth-child(1),
+    #radio2:checked ~ .navigation-manual .manual-btn:nth-child(2),
+    #radio3:checked ~ .navigation-manual .manual-btn:nth-child(3),
+    #radio4:checked ~ .navigation-manual .manual-btn:nth-child(4) {
+      background: #fff;
+    }
+
+    h1, h2 {
+      font-family: 'Merriweather', serif;
+      color: var(--heading-color);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    header {
+      background: linear-gradient(90deg, #a284ef 0%, #7859c8 100%);
+      color: white;
+      padding: 2.2rem 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    header h1 { font-size: 2.4rem; margin-bottom: 0.35rem; }
+
+    main { max-width: 980px; margin: 2rem auto; padding: 0 1rem; }
+
+    section {
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 8px 16px rgba(46, 125, 50, 0.2);
+      padding: 1.8rem 2rem;
+      margin-bottom: 2.4rem;
+      transition: transform 0.5s ease, opacity 0.6s ease;
+      opacity: 0; transform: translateY(20px);
+    }
+    section.slide-in-left { opacity: 1; transform: translateY(0); }
+
+    h2 {
+      border-bottom: 3px solid var(--accent-color);
+      padding-bottom: 0.35rem; margin-bottom: 1.2rem;
+    }
+
+    ul { list-style-type: disc; margin-left: 1.5rem; }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      margin-top: 1.5rem;
+    }
+    .gallery img {
+      width: 100%; height: 260px; object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(46, 125, 50, 0.25);
+      transition: transform 0.25s ease;
+      cursor: pointer;
+    }
+    .gallery img:hover { transform: scale(1.04); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Karanja Tree (Pongamia pinnata) | करंज</h1>
+    <p>Shade Tree • Medicinal Uses • Biofuel Source</p>
+
+    <div class="slider">
+      <input type="radio" name="radio-btn" id="radio1" checked>
+      <input type="radio" name="radio-btn" id="radio2">
+      <input type="radio" name="radio-btn" id="radio3">
+      <input type="radio" name="radio-btn" id="radio4">
+
+      <div class="slides">
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/c2/dc/1b/c2dc1b79e65c7a1adcf3d300a66c638a.jpg" alt="Karanja Tree full view">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/4a/5b/8e/4a5b8eae8503c2e8223f4cbd32abd999.jpg" alt="Leaves of Pongamia pinnata">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/1200x/1e/fe/47/1efe479e7a1d671a86cc7ff9270467d7.jpg"alt="Karanja flowers">
+        </div>
+        <div class="slide">
+          <img src="https://i.pinimg.com/736x/a9/93/af/a993afcbac2236551efa992acbe8a5dc.jpg" alt="Karanja seeds and pods">
+        </div>
+      </div>
+
+      <div class="navigation-manual">
+        <label for="radio1" class="manual-btn"></label>
+        <label for="radio2" class="manual-btn"></label>
+        <label for="radio3" class="manual-btn"></label>
+        <label for="radio4" class="manual-btn"></label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Karanja / करंज</h2>
+      <dl>
+        <dt>Scientific Name:</dt>
+        <dd><em>Pongamia pinnata</em> (syn. Millettia pinnata)</dd>
+
+        <dt>Family:</dt>
+        <dd>Fabaceae (Legume family)</dd>
+
+        <dt>Common Names:</dt>
+        <dd>Karanja, Indian Beech, Pongam, करंज</dd>
+
+        <dt>Height:</dt>
+        <dd>Up to 15–20 m</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Introduction / परिचय</h2>
+      <p>
+        The Karanja tree (<em>Pongamia pinnata</em>) is a medium-sized, nitrogen-fixing tree widely planted for shade, soil improvement, medicine, and oilseed production. Its seeds yield an oil (Karanja oil) used in traditional medicine, soaps, and as a promising biofuel.
+      </p>
+      <hr>
+      <p>
+        करंज (<em>Pongamia pinnata</em>) हा मध्यम आकाराचा वृक्ष असून वातावरणातील नायट्रोजन जमिनीत बांधतो. याचा वापर सावलीसाठी, माती सुपीक करण्यासाठी, औषधोपचारात व बियांपासून तेल निर्मितीसाठी होतो. करंज तेलाचा उपयोग औषधी, साबण बनवणे तसेच बायोडिझेल निर्मितीसाठीही केला जातो.
+      </p>
+    </section>
+
+    <section>
+      <h2>Botanical Characteristics / वनस्पतीशास्त्रीय वैशिष्ट्ये</h2>
+      <ul>
+        <li>Medium-sized evergreen, 15–20 m tall.</li>
+        <li>Leaves pinnate, dark green, glossy.</li>
+        <li>Flowers: pinkish-white to lavender, in clusters.</li>
+        <li>Fruits: flat pods with 1–2 brown seeds.</li>
+        <li>Drought tolerant, thrives in tropical & subtropical regions.</li>
+      </ul>
+      <hr>
+      <ul>
+        <li>१५–२० मी उंच, सदापर्णी मध्यम आकाराचा वृक्ष.</li>
+        <li>पाने संयुक्त, गर्द हिरवी व चमकदार.</li>
+        <li>फुले गुलाबी-पांढरी ते फिकट जांभळी, घोसात.</li>
+        <li>फळे सपाट शेंगा; १–२ तपकिरी बिया.</li>
+        <li>दुष्काळ सहनशील; उष्णकटिबंधीय भागात चांगली वाढ.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Uses & Importance / उपयोग आणि महत्त्व</h2>
+      <ul>
+        <li><strong>Biofuel:</strong> Seeds yield oil for biodiesel.</li>
+        <li><strong>Medicinal:</strong> Oil used for skin diseases, rheumatism.</li>
+        <li><strong>Agroforestry:</strong> Soil fertility through nitrogen fixation.</li>
+        <li><strong>Shade & Avenue:</strong> Planted along roads, farms, parks.</li>
+        <li><strong>Wood:</strong> Used for small implements and fuelwood.</li>
+      </ul>
+      <hr>
+      <ul>
+        <li><strong>बायोडिझेल:</strong> बियांपासून इंधन तेल तयार होते.</li>
+        <li><strong>औषधी:</strong> तेल त्वचारोग, संधिवात उपचारात उपयुक्त.</li>
+        <li><strong>शेती:</strong> माती सुपीक करण्यासाठी लागवड.</li>
+        <li><strong>सावली:</strong> रस्त्यालगत, शेतात, बागेत लागवड.</li>
+        <li><strong>लाकूड:</strong> छोट्या साधनांसाठी व इंधनासाठी वापर.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Photo Gallery / छायाचित्रे</h2>
+      <div class="gallery">
+        <img src="https://i.pinimg.com/736x/10/b9/29/10b929cd570bc18fbfa135cbec1568b7.jpg" alt="Karanja Tree" loading="lazy" />
+        <img src="https://i.pinimg.com/1200x/7a/cf/e3/7acfe3a16996add61ce72880833d4bbf.jpg" alt="Leaves" loading="lazy" />
+        <img src="https://i.pinimg.com/1200x/f0/e6/be/f0e6be2f090f0f6de543685f728b3a22.jpg" alt="Flowers" loading="lazy" />
+        <img src="https://i.pinimg.com/1200x/a1/7b/64/a17b64cf470e7b629ea733479c0f536c.jpg" alt="Seeds and pods" loading="lazy" />
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const sections = document.querySelectorAll('section');
+    function checkSlide() {
+      const triggerBottom = window.innerHeight * 0.88;
+      sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if (sectionTop < triggerBottom) section.classList.add('slide-in-left');
+      });
+    }
+    window.addEventListener('scroll', checkSlide);
+    window.addEventListener('load', checkSlide);
+
+    let currentSlide = 1;
+    const totalSlides = 4;
+    const slideInterval = 3000;
+    function autoSlide() {
+      setInterval(() => {
+        currentSlide = (currentSlide % totalSlides) + 1;
+        const radio = document.getElementById(`radio${currentSlide}`);
+        if (radio) radio.checked = true;
+      }, slideInterval);
+    }
+    window.addEventListener('load', autoSlide);
+  </script>
+</body>
+</html>
